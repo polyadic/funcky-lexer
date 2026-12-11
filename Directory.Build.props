@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project>
     <PropertyGroup Label="C# Settings">
-        <LangVersion>14.0</LangVersion>
+        <LangVersion>15.0</LangVersion>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
     </PropertyGroup>
@@ -22,7 +22,7 @@
         <PackageReference Include="Messerli.CodeStyle" PrivateAssets="all" />
     </ItemGroup>
     <PropertyGroup Label="Code Style">
-        <AnalysisLevel>10.0</AnalysisLevel>
+        <AnalysisLevel>11.0</AnalysisLevel>
     </PropertyGroup>
 
     <!-- Source Link is included in the .NET SDK since .NET 8, no package reference needed. -->

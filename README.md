@@ -15,7 +15,7 @@ Can you write a lexer in a single expression? Now you can.
 ### Version 3.0
 
 * Depends on Funcky 4.0 (breaking: `Option<T>` is part of the public API).
-* Targets `net10.0` and `net8.0`; `net5.0` is no longer supported.
+* Targets `net11.0`, `net10.0` and `net8.0`; `net5.0` is no longer supported.
 
 ### Version 2.0
 
