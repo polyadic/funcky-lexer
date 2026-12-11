@@ -46,8 +46,7 @@ public static class ArithmeticLexerRules
            || builder.Peek().Match(none: false, some: c => c == '.');
 
     private static double ParsedDouble(ILexemeBuilder builder)
-        => builder.CurrentToken
-            .ParseDoubleOrNone()
+        => double.ParseOrNone(builder.CurrentToken)
             .GetOrElse(() => throw new Exception("Could not parse number: " + builder.CurrentToken));
 
     private static Lexeme ScanIdentifier(ILexemeBuilder builder)
