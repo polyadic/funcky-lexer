@@ -1,4 +1,5 @@
-﻿using Funcky.Lexer.Test.LexerRules;
+﻿using Funcky.Extensions;
+using Funcky.Lexer.Test.LexerRules;
 using Funcky.Lexer.Test.Mocks;
 using Funcky.Lexer.Test.Tokens;
 
@@ -51,7 +52,7 @@ public sealed class InjectionTest
     [Fact]
     public void WhenGivenAPostProcessFunctionTheLexemesAreChangedAccordingly()
     {
-        var sequence = Sequence.Return(new Lexeme(new NumberToken(1337.42), new Position(0, 7, LineAnchor.DocumentStart)));
+        var sequence = Enumerable.Return(new Lexeme(new NumberToken(1337.42), new Position(0, 7, LineAnchor.DocumentStart)));
 
         var result = ArithmeticLexerRules.GetRules()
             .WithPostProcess(_ => sequence)

@@ -22,5 +22,5 @@ internal sealed class LexerReader(string expression) : ILexerReader
     private Option<char> PeekAt(int position)
         => position >= NoLookAhead && position < expression.Length
             ? expression[position]
-            : Option<char>.None;
+            : Option.None;
 }
