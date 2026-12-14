@@ -3,24 +3,11 @@
 Can you write a lexer in a single expression? Now you can.
 
 [![Build](https://github.com/polyadic/funcky-lexer/actions/workflows/dotnet.yml/badge.svg)](https://github.com/polyadic/funcky-lexer/actions/workflows/dotnet.yml)
+[![NuGet package](https://img.shields.io/nuget/v/Funcky.Lexer)](https://www.nuget.org/packages/Funcky.Lexer)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](https://raw.githubusercontent.com/polyadic/funcky/main/LICENSE-MIT)
 [![Licence: Apache](https://img.shields.io/badge/licence-Apache-green)](https://raw.githubusercontent.com/polyadic/funcky/main/LICENSE-Apache)
 
-## Package
-
-[![NuGet package](https://buildstats.info/nuget/Funcky.Lexer)](https://www.nuget.org/packages/Funcky.Lexer)
-
-## ChangeLog
-
-### Version 3.0
-
-* Depends on Funcky 4.0 (breaking: `Option<T>` is part of the public API).
-* Targets `net11.0`, `net10.0` and `net8.0`; `net5.0` is no longer supported.
-
-### Version 2.0
-
-* Performance improved by a factor of 500.
-* Removed ILinePositionCalculator interface and everything related. (The cost of the abstraction was too high.)
+See the [changelog](https://github.com/polyadic/funcky-lexer/blob/main/changelog.md) for what changed in each version.
 
 ## Example
 
