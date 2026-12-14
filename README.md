@@ -12,6 +12,11 @@ Can you write a lexer in a single expression? Now you can.
 
 ## ChangeLog
 
+### Version 3.0
+
+* Depends on Funcky 4.0 (breaking: `Option<T>` is part of the public API).
+* Targets `net11.0`, `net10.0` and `net8.0`; `net5.0` is no longer supported.
+
 ### Version 2.0
 
 * Performance improved by a factor of 500.

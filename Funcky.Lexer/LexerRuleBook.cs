@@ -56,7 +56,7 @@ public sealed class LexerRuleBook
     }
 
     private ImmutableList<Lexeme> CreateLexemes(ILexerReader reader)
-        => Sequence.Cycle(Unit.Value)
+        => Enumerable.Cycle(Unit.Value)
             .TakeWhile(_ => HasTokensLeft(reader))
             .Aggregate(LexemeAggregate.Empty, AggregateLexeme(reader))
             .Lexemes;

@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project>
-    <PropertyGroup>
-        <LangVersion>12.0</LangVersion>
-
+    <PropertyGroup Label="C# Settings">
+        <LangVersion>15.0</LangVersion>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
     </PropertyGroup>
@@ -18,25 +17,18 @@
         <Copyright>© Polyadic. All rights reserved.</Copyright>
     </PropertyGroup>
 
-    <PropertyGroup>
-        <CheckEolTargetFramework>false</CheckEolTargetFramework>
-    </PropertyGroup>
     <ItemGroup Label="Code Style">
         <PackageReference Include="Funcky.Analyzers" PrivateAssets="all" />
         <PackageReference Include="Messerli.CodeStyle" PrivateAssets="all" />
     </ItemGroup>
     <PropertyGroup Label="Code Style">
-        <AnalysisLevel>5.0</AnalysisLevel>
+        <AnalysisLevel>11.0</AnalysisLevel>
     </PropertyGroup>
-    <PropertyGroup Label="C# Settings">
-        <ImplicitUsings>enable</ImplicitUsings>
-    </PropertyGroup>
+
+    <!-- Source Link is included in the .NET SDK since .NET 8, no package reference needed. -->
     <PropertyGroup Label="Deterministic Builds and Source Link">
         <PublishRepositoryUrl>true</PublishRepositoryUrl>
         <ContinuousIntegrationBuild Condition="'$(GITHUB_ACTIONS)' == 'true'">true</ContinuousIntegrationBuild>
         <EmbedUntrackedSources>true</EmbedUntrackedSources>
     </PropertyGroup>
-    <ItemGroup Label="Deterministic Builds and Source Link">
-        <PackageReference Include="Microsoft.SourceLink.GitHub" PrivateAssets="All"/>
-    </ItemGroup>
 </Project>

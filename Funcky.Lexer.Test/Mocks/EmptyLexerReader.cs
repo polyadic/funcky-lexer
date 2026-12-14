@@ -8,8 +8,8 @@ internal sealed class EmptyLexerReader : ILexerReader
     public int Position => LineAnchor.DocumentStart.StartOfLine;
 
     public Option<char> Peek(int lookAhead = NoLookAhead)
-        => Option<char>.None;
+        => Option.None;
 
     public Option<char> Read()
-        => Option<char>.None;
+        => Option.None;
 }

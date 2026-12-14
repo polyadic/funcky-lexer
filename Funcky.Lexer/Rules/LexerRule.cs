@@ -10,7 +10,7 @@ internal sealed class LexerRule(Predicate<char> symbolPredicate, Lexeme.Factory 
     public Option<Lexeme> Match(ILexemeBuilder builder)
         => ApplyPredicate(builder).GetOrElse(false)
             ? createLexeme(builder)
-            : Option<Lexeme>.None;
+            : Option.None;
 
     public bool IsActive(IReadOnlyList<Lexeme> context)
         => true;

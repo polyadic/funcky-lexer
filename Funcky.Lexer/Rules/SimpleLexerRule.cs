@@ -15,7 +15,7 @@ internal sealed class SimpleLexerRule<TToken>(string textSymbol) : ILexerRule
     public Option<Lexeme> Match(ILexemeBuilder builder)
         => builder.IsSymbolMatching(textSymbol) && (_isOperator || builder.HasWordBoundary(textSymbol)) && builder.ConsumeSymbol(textSymbol)
             ? builder.Build(new TToken())
-            : Option<Lexeme>.None;
+            : Option.None;
 
     public bool IsActive(IReadOnlyList<Lexeme> context)
         => true;
